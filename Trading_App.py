@@ -10,7 +10,11 @@ st.title("Trading Guide App :bar_chart:")
 
 st.header("We provide the greatest platforms for you to collect all information in stocks.")
 
-st.image("app.jfif")
+st.image("app.png")
+# col1, col2, col3 = st.columns([1, 3, 1])
+
+# with col2:
+#     st.image("app.png")
 
 st.markdown("## We provide the following services:")
 
