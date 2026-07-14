@@ -57,12 +57,11 @@ Time_Series_Project/
 │
 └── screenshots/
     ├── home.png
-    ├── home1.png
+    ├── home2.png
     ├── analysis1.png
     ├── analysis2.png
     ├── analysis3.png
-    ├── prediction1.png
-    └── prediction2.png
+    ├── prediction.png
 ```
 
 ---
@@ -75,7 +74,7 @@ Time_Series_Project/
 
 ### 🏠 Home Page (Services Section)
 
-![Home Page - Services](screenshots/home1.png)
+![Home Page - Services](screenshots/home2.png)
 
 ---
 
@@ -97,13 +96,9 @@ Time_Series_Project/
 
 ### 🔮 Stock Prediction
 
-#### Prediction Input
+#### Prediction Results
 
-![Prediction 1](screenshots/prediction1.png)
-
-#### Forecast Results
-
-![Prediction 2](screenshots/prediction2.png)
+![Prediction](screenshots/prediction.png)
 
 ## ▶️ How to Run
 
